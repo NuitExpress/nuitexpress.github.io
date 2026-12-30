@@ -1,0 +1,2077 @@
+{
+ "maj": "2026-12-30",
+ "vus": 1822,
+ "par_an": {
+  "2024": 211,
+  "2025": 198,
+  "2026": 227
+ },
+ "notes": {
+  "0.5": 59,
+  "1": 133,
+  "1.5": 76,
+  "2": 129,
+  "2.5": 187,
+  "3": 409,
+  "3.5": 348,
+  "4": 247,
+  "4.5": 153,
+  "5": 80
+ },
+ "decennies": {
+  "1890": [
+   6,
+   6,
+   13.5
+  ],
+  "1900": [
+   4,
+   4,
+   11
+  ],
+  "1910": [
+   1,
+   1,
+   2.5
+  ],
+  "1920": [
+   9,
+   9,
+   32
+  ],
+  "1930": [
+   17,
+   17,
+   54
+  ],
+  "1940": [
+   17,
+   17,
+   59
+  ],
+  "1950": [
+   31,
+   31,
+   118.5
+  ],
+  "1960": [
+   64,
+   64,
+   243
+  ],
+  "1970": [
+   80,
+   80,
+   289.5
+  ],
+  "1980": [
+   123,
+   123,
+   420.5
+  ],
+  "1990": [
+   160,
+   159,
+   531
+  ],
+  "2000": [
+   326,
+   326,
+   977.5
+  ],
+  "2010": [
+   581,
+   581,
+   1559
+  ],
+  "2020": [
+   402,
+   402,
+   1210.5
+  ]
+ },
+ "favoris": [
+  {
+   "n": "Paris, Texas",
+   "y": "1984",
+   "img": "images/favoris/paris-texas.jpg"
+  },
+  {
+   "n": "Chungking Express",
+   "y": "1994",
+   "img": "images/favoris/chungking-express.jpg"
+  },
+  {
+   "n": "Mad Max: Fury Road",
+   "y": "2015",
+   "img": "images/favoris/mad-max-fury-road.jpg"
+  },
+  {
+   "n": "El laberinto del fauno",
+   "y": "2006",
+   "img": "images/favoris/el-laberinto-del-fauno.jpg"
+  }
+ ],
+ "top": [
+  {
+   "p": "1",
+   "n": "Paris, Texas",
+   "y": "1984",
+   "u": "https://boxd.it/29Ts"
+  },
+  {
+   "p": "2",
+   "n": "Chungking Express",
+   "y": "1994",
+   "u": "https://boxd.it/1UDa"
+  },
+  {
+   "p": "3",
+   "n": "Mad Max: Fury Road",
+   "y": "2015",
+   "u": "https://boxd.it/2DjO"
+  },
+  {
+   "p": "4",
+   "n": "Phantom of the Paradise",
+   "y": "1974",
+   "u": "https://boxd.it/1s34"
+  },
+  {
+   "p": "5",
+   "n": "Magnolia",
+   "y": "1999",
+   "u": "https://boxd.it/2aze"
+  },
+  {
+   "p": "6",
+   "n": "Mon Oncle",
+   "y": "1958",
+   "u": "https://boxd.it/2apy"
+  },
+  {
+   "p": "7",
+   "n": "L'Armée des ombres",
+   "y": "1969",
+   "u": "https://boxd.it/1Mli"
+  },
+  {
+   "p": "8",
+   "n": "Mulholland Drive",
+   "y": "2001",
+   "u": "https://boxd.it/297o"
+  },
+  {
+   "p": "9",
+   "n": "Jurassic Park",
+   "y": "1993",
+   "u": "https://boxd.it/2aA2"
+  },
+  {
+   "p": "10",
+   "n": "Akira",
+   "y": "1988",
+   "u": "https://boxd.it/2b1i"
+  },
+  {
+   "p": "11",
+   "n": "The Party",
+   "y": "1968",
+   "u": "https://boxd.it/1VnC"
+  },
+  {
+   "p": "12",
+   "n": "Druk",
+   "y": "2020",
+   "u": "https://boxd.it/lkba"
+  },
+  {
+   "p": "13",
+   "n": "Blade Runner",
+   "y": "1982",
+   "u": "https://boxd.it/2bcA"
+  },
+  {
+   "p": "14",
+   "n": "Eternal Sunshine of the Spotless Mind",
+   "y": "2004",
+   "u": "https://boxd.it/6YK"
+  },
+  {
+   "p": "15",
+   "n": "La Dolce Vita",
+   "y": "1960",
+   "u": "https://boxd.it/2anC"
+  },
+  {
+   "p": "16",
+   "n": "Children of Men",
+   "y": "2006",
+   "u": "https://boxd.it/1Y2i"
+  },
+  {
+   "p": "17",
+   "n": "Le Tombeau des lucioles",
+   "y": "1988",
+   "u": "https://boxd.it/1RUM"
+  },
+  {
+   "p": "18",
+   "n": "Memories of Murder",
+   "y": "2003",
+   "u": "https://boxd.it/1TSo"
+  },
+  {
+   "p": "19",
+   "n": "Alien",
+   "y": "1979",
+   "u": "https://boxd.it/2awY"
+  },
+  {
+   "p": "20",
+   "n": "The Deer Hunter",
+   "y": "1978",
+   "u": "https://boxd.it/1T6O"
+  }
+ ],
+ "top_annee": {
+  "an": "2026",
+  "films": [
+   {
+    "n": "You Can See Everything",
+    "y": "2026",
+    "r": 5.0,
+    "u": "https://boxd.it/16mVo",
+    "s": "you-can-see-everything"
+   },
+   {
+    "n": "La Gradiva",
+    "y": "2026",
+    "r": 5.0,
+    "u": "https://boxd.it/HGtE",
+    "s": "la-gradiva"
+   },
+   {
+    "n": "My Father's Shadow",
+    "y": "2025",
+    "r": 4.5,
+    "u": "https://boxd.it/T1a6",
+    "s": "my-fathers-shadow-2025"
+   },
+   {
+    "n": "Notre salut",
+    "y": "2026",
+    "r": 4.5,
+    "u": "https://boxd.it/OkGA",
+    "s": "a-man-of-his-time"
+   },
+   {
+    "n": "La Grazia",
+    "y": "2025",
+    "r": 4.5,
+    "u": "https://boxd.it/RLHm",
+    "s": "la-grazia"
+   },
+   {
+    "n": "Godzilla Minus Zero",
+    "y": "2026",
+    "r": 4.0,
+    "u": "https://boxd.it/R9dS",
+    "s": "godzilla-minus-zero"
+   },
+   {
+    "n": "The Mastermind",
+    "y": "2025",
+    "r": 4.0,
+    "u": "https://boxd.it/Q7ge",
+    "s": "the-mastermind-2025"
+   },
+   {
+    "n": "The Drama",
+    "y": "2026",
+    "r": 4.0,
+    "u": "https://boxd.it/OA2w",
+    "s": "the-drama"
+   },
+   {
+    "n": "Club Kid",
+    "y": "2026",
+    "r": 4.0,
+    "u": "https://boxd.it/Z6lK",
+    "s": "club-kid"
+   },
+   {
+    "n": "Marty Supreme",
+    "y": "2025",
+    "r": 4.0,
+    "u": "https://boxd.it/Off0",
+    "s": "marty-supreme"
+   }
+  ]
+ },
+ "cineastes": [
+  {
+   "d": "Alfonso Cuarón",
+   "url": "https://boxd.it/WZg7C",
+   "films": [
+    {
+     "n": "Y Tu Mamá También",
+     "y": "2001",
+     "r": 5.0,
+     "s": "y-tu-mama-tambien"
+    },
+    {
+     "n": "Children of Men",
+     "y": "2006",
+     "r": 5.0,
+     "s": "children-of-men"
+    },
+    {
+     "n": "Roma",
+     "y": "2018",
+     "r": 4.5,
+     "s": "roma-2018"
+    },
+    {
+     "n": "Gravity",
+     "y": "2013",
+     "r": 4.0,
+     "s": "gravity-2013"
+    },
+    {
+     "n": "Harry Potter and the Prisoner of Azkaban",
+     "y": "2004",
+     "r": 3.5,
+     "s": "harry-potter-and-the-prisoner-of-azkaban"
+    }
+   ]
+  },
+  {
+   "d": "Stanley Kubrick",
+   "url": "https://boxd.it/N8ngO",
+   "films": [
+    {
+     "n": "2001: A Space Odyssey",
+     "y": "1968",
+     "r": 5.0,
+     "s": "2001-a-space-odyssey"
+    },
+    {
+     "n": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+     "y": "1964",
+     "r": 5.0,
+     "s": "dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb"
+    },
+    {
+     "n": "A Clockwork Orange",
+     "y": "1971",
+     "r": 4.5,
+     "s": "a-clockwork-orange"
+    },
+    {
+     "n": "The Shining",
+     "y": "1980",
+     "r": 4.0,
+     "s": "the-shining"
+    },
+    {
+     "n": "Paths of Glory",
+     "y": "1957",
+     "r": 4.0,
+     "s": "paths-of-glory"
+    },
+    {
+     "n": "Full Metal Jacket",
+     "y": "1987",
+     "r": 3.5,
+     "s": "full-metal-jacket"
+    }
+   ]
+  },
+  {
+   "d": "Paul Thomas Anderson",
+   "url": "https://boxd.it/P4O1Q",
+   "films": [
+    {
+     "n": "Magnolia",
+     "y": "1999",
+     "r": 5.0,
+     "s": "magnolia"
+    },
+    {
+     "n": "Punch-Drunk Love",
+     "y": "2002",
+     "r": 5.0,
+     "s": "punch-drunk-love"
+    },
+    {
+     "n": "There Will Be Blood",
+     "y": "2007",
+     "r": 4.5,
+     "s": "there-will-be-blood"
+    },
+    {
+     "n": "One Battle After Another",
+     "y": "2025",
+     "r": 4.0,
+     "s": "one-battle-after-another"
+    },
+    {
+     "n": "Boogie Nights",
+     "y": "1997",
+     "r": 4.0,
+     "s": "boogie-nights"
+    },
+    {
+     "n": "Licorice Pizza",
+     "y": "2021",
+     "r": 4.0,
+     "s": "licorice-pizza"
+    },
+    {
+     "n": "Hard Eight",
+     "y": "1996",
+     "r": 3.5,
+     "s": "hard-eight"
+    }
+   ]
+  },
+  {
+   "d": "Sergio Leone",
+   "url": "https://boxd.it/Qgkvk",
+   "films": [
+    {
+     "n": "Il buono, il brutto, il cattivo",
+     "y": "1966",
+     "r": 5.0,
+     "s": "the-good-the-bad-and-the-ugly"
+    },
+    {
+     "n": "Once Upon a Time in America",
+     "y": "1984",
+     "r": 4.5,
+     "s": "once-upon-a-time-in-america"
+    },
+    {
+     "n": "C'era una volta il West",
+     "y": "1968",
+     "r": 4.5,
+     "s": "once-upon-a-time-in-the-west"
+    },
+    {
+     "n": "For a Few Dollars More",
+     "y": "1965",
+     "r": 4.0,
+     "s": "for-a-few-dollars-more"
+    },
+    {
+     "n": "Duck, You Sucker",
+     "y": "1971",
+     "r": 4.0,
+     "s": "duck-you-sucker"
+    },
+    {
+     "n": "A Fistful of Dollars",
+     "y": "1964",
+     "r": 3.5,
+     "s": "a-fistful-of-dollars"
+    }
+   ]
+  },
+  {
+   "d": "Bong Joon-ho",
+   "url": "https://boxd.it/MX7Bk",
+   "films": [
+    {
+     "n": "Memories of Murder",
+     "y": "2003",
+     "r": 5.0,
+     "s": "memories-of-murder"
+    },
+    {
+     "n": "Parasite",
+     "y": "2019",
+     "r": 5.0,
+     "s": "parasite-2019"
+    },
+    {
+     "n": "Snowpiercer",
+     "y": "2013",
+     "r": 4.5,
+     "s": "snowpiercer"
+    },
+    {
+     "n": "The Host",
+     "y": "2006",
+     "r": 4.0,
+     "s": "the-host"
+    },
+    {
+     "n": "Mickey 17",
+     "y": "2025",
+     "r": 3.5,
+     "s": "mickey-17"
+    },
+    {
+     "n": "Okja",
+     "y": "2017",
+     "r": 3.0,
+     "s": "okja"
+    },
+    {
+     "n": "Mother",
+     "y": "2009",
+     "r": null,
+     "s": "mother-2009"
+    },
+    {
+     "n": "Barking Dogs Never Bite",
+     "y": "2000",
+     "r": null,
+     "s": "barking-dogs-never-bite"
+    }
+   ]
+  },
+  {
+   "d": "David Lynch",
+   "url": "https://boxd.it/MYE38",
+   "films": [
+    {
+     "n": "Mulholland Drive",
+     "y": "2001",
+     "r": 5.0,
+     "s": "mulholland-drive"
+    },
+    {
+     "n": "Blue Velvet",
+     "y": "1986",
+     "r": 5.0,
+     "s": "blue-velvet"
+    },
+    {
+     "n": "Lost Highway",
+     "y": "1997",
+     "r": 4.5,
+     "s": "lost-highway"
+    },
+    {
+     "n": "The Elephant Man",
+     "y": "1980",
+     "r": 4.5,
+     "s": "the-elephant-man"
+    },
+    {
+     "n": "Twin Peaks: The Return",
+     "y": "2017",
+     "r": 4.5,
+     "s": "twin-peaks-the-return"
+    },
+    {
+     "n": "Wild at Heart",
+     "y": "1990",
+     "r": 4.0,
+     "s": "wild-at-heart"
+    },
+    {
+     "n": "Twin Peaks",
+     "y": "1989",
+     "r": 4.0,
+     "s": "twin-peaks"
+    },
+    {
+     "n": "The Straight Story",
+     "y": "1999",
+     "r": 4.0,
+     "s": "the-straight-story"
+    },
+    {
+     "n": "Twin Peaks: Fire Walk with Me",
+     "y": "1992",
+     "r": 4.0,
+     "s": "twin-peaks-fire-walk-with-me"
+    },
+    {
+     "n": "Eraserhead",
+     "y": "1977",
+     "r": 3.5,
+     "s": "eraserhead"
+    },
+    {
+     "n": "Dune",
+     "y": "1984",
+     "r": 3.0,
+     "s": "dune"
+    },
+    {
+     "n": "Inland Empire",
+     "y": "2006",
+     "r": 2.5,
+     "s": "inland-empire"
+    }
+   ]
+  },
+  {
+   "d": "Dario Argento",
+   "url": "https://boxd.it/MUMfI",
+   "films": [
+    {
+     "n": "Profondo rosso",
+     "y": "1975",
+     "r": 5.0,
+     "s": "deep-red"
+    },
+    {
+     "n": "Suspiria",
+     "y": "1977",
+     "r": 5.0,
+     "s": "suspiria"
+    },
+    {
+     "n": "Phenomena",
+     "y": "1985",
+     "r": 4.5,
+     "s": "phenomena"
+    },
+    {
+     "n": "Inferno",
+     "y": "1980",
+     "r": 4.5,
+     "s": "inferno-1980"
+    },
+    {
+     "n": "The Bird with the Crystal Plumage",
+     "y": "1970",
+     "r": 4.0,
+     "s": "the-bird-with-the-crystal-plumage"
+    },
+    {
+     "n": "Opera",
+     "y": "1987",
+     "r": 4.0,
+     "s": "opera"
+    },
+    {
+     "n": "Four Flies on Grey Velvet",
+     "y": "1971",
+     "r": 3.5,
+     "s": "four-flies-on-grey-velvet"
+    },
+    {
+     "n": "Tenebre",
+     "y": "1982",
+     "r": 3.5,
+     "s": "tenebre"
+    },
+    {
+     "n": "The Cat o' Nine Tails",
+     "y": "1971",
+     "r": 3.0,
+     "s": "the-cat-o-nine-tails"
+    },
+    {
+     "n": "The Stendhal Syndrome",
+     "y": "1996",
+     "r": 2.5,
+     "s": "the-stendhal-syndrome"
+    }
+   ]
+  },
+  {
+   "d": "Mario Bava",
+   "url": "https://boxd.it/PKXWq",
+   "films": [
+    {
+     "n": "Diabolik",
+     "y": "1968",
+     "r": 4.5,
+     "s": "danger-diabolik"
+    },
+    {
+     "n": "Lisa e il diavolo",
+     "y": "1974",
+     "r": 4.5,
+     "s": "lisa-and-the-devil"
+    },
+    {
+     "n": "Sei donne per l'assassino",
+     "y": "1964",
+     "r": 4.0,
+     "s": "blood-and-black-lace"
+    },
+    {
+     "n": "A Bay of Blood",
+     "y": "1971",
+     "r": 4.0,
+     "s": "a-bay-of-blood"
+    },
+    {
+     "n": "The Girl Who Knew Too Much",
+     "y": "1963",
+     "r": 4.0,
+     "s": "the-girl-who-knew-too-much"
+    },
+    {
+     "n": "Black Sunday",
+     "y": "1960",
+     "r": 3.5,
+     "s": "black-sunday-1960"
+    },
+    {
+     "n": "Kill, Baby... Kill!",
+     "y": "1966",
+     "r": 3.5,
+     "s": "kill-baby-kill"
+    },
+    {
+     "n": "Planet of the Vampires",
+     "y": "1965",
+     "r": 3.0,
+     "s": "planet-of-the-vampires"
+    }
+   ]
+  },
+  {
+   "d": "James Cameron",
+   "url": "https://boxd.it/MXL1Q",
+   "films": [
+    {
+     "n": "Avatar",
+     "y": "2009",
+     "r": 4.5,
+     "s": "avatar"
+    },
+    {
+     "n": "Terminator 2: Judgment Day",
+     "y": "1991",
+     "r": 4.5,
+     "s": "terminator-2-judgment-day"
+    },
+    {
+     "n": "Avatar: The Way of Water",
+     "y": "2022",
+     "r": 4.5,
+     "s": "avatar-the-way-of-water"
+    },
+    {
+     "n": "Aliens",
+     "y": "1986",
+     "r": 4.0,
+     "s": "aliens"
+    },
+    {
+     "n": "Avatar: Fire and Ash",
+     "y": "2025",
+     "r": 4.0,
+     "s": "avatar-fire-and-ash"
+    },
+    {
+     "n": "The Abyss",
+     "y": "1989",
+     "r": 4.0,
+     "s": "the-abyss"
+    },
+    {
+     "n": "Titanic",
+     "y": "1997",
+     "r": 4.0,
+     "s": "titanic-1997"
+    },
+    {
+     "n": "The Terminator",
+     "y": "1984",
+     "r": 3.5,
+     "s": "the-terminator"
+    },
+    {
+     "n": "True Lies",
+     "y": "1994",
+     "r": 3.0,
+     "s": "true-lies"
+    },
+    {
+     "n": "Piranha II: The Spawning",
+     "y": "1982",
+     "r": 2.5,
+     "s": "piranha-ii-the-spawning"
+    }
+   ]
+  },
+  {
+   "d": "Martin Scorsese",
+   "url": "https://boxd.it/WORII",
+   "films": [
+    {
+     "n": "Raging Bull",
+     "y": "1980",
+     "r": 5.0,
+     "s": "raging-bull"
+    },
+    {
+     "n": "Taxi Driver",
+     "y": "1976",
+     "r": 4.5,
+     "s": "taxi-driver"
+    },
+    {
+     "n": "The King of Comedy",
+     "y": "1982",
+     "r": 4.5,
+     "s": "the-king-of-comedy"
+    },
+    {
+     "n": "Killers of the Flower Moon",
+     "y": "2023",
+     "r": 4.0,
+     "s": "killers-of-the-flower-moon"
+    },
+    {
+     "n": "GoodFellas",
+     "y": "1990",
+     "r": 4.0,
+     "s": "goodfellas"
+    },
+    {
+     "n": "The Wolf of Wall Street",
+     "y": "2013",
+     "r": 4.0,
+     "s": "the-wolf-of-wall-street"
+    },
+    {
+     "n": "Shutter Island",
+     "y": "2010",
+     "r": 4.0,
+     "s": "shutter-island"
+    },
+    {
+     "n": "The Aviator",
+     "y": "2004",
+     "r": 3.5,
+     "s": "the-aviator"
+    },
+    {
+     "n": "Casino",
+     "y": "1995",
+     "r": 3.5,
+     "s": "casino"
+    },
+    {
+     "n": "Mean Streets",
+     "y": "1973",
+     "r": 3.0,
+     "s": "mean-streets"
+    },
+    {
+     "n": "Hugo",
+     "y": "2011",
+     "r": 3.0,
+     "s": "hugo"
+    }
+   ]
+  },
+  {
+   "d": "Costa Gavras",
+   "url": "https://boxd.it/N2Xle",
+   "films": [
+    {
+     "n": "Z",
+     "y": "1969",
+     "r": 5.0,
+     "s": "z"
+    },
+    {
+     "n": "Un homme de trop",
+     "y": "1967",
+     "r": 4.0,
+     "s": "shock-troops"
+    },
+    {
+     "n": "Compartiment tueurs",
+     "y": "1965",
+     "r": 3.5,
+     "s": "the-sleeping-car-murders"
+    },
+    {
+     "n": "The Confession",
+     "y": "1970",
+     "r": 3.0,
+     "s": "the-confession-1970"
+    },
+    {
+     "n": "Amen.",
+     "y": "2002",
+     "r": 3.0,
+     "s": "amen"
+    }
+   ]
+  },
+  {
+   "d": "Guillermo del Toro",
+   "url": "https://boxd.it/WLY4Y",
+   "films": [
+    {
+     "n": "El laberinto del fauno",
+     "y": "2006",
+     "r": 5.0,
+     "s": "pans-labyrinth"
+    },
+    {
+     "n": "El espinazo del diablo",
+     "y": "2001",
+     "r": 4.5,
+     "s": "the-devils-backbone"
+    },
+    {
+     "n": "Nightmare Alley",
+     "y": "2021",
+     "r": 4.5,
+     "s": "nightmare-alley-2021"
+    },
+    {
+     "n": "Frankenstein",
+     "y": "2025",
+     "r": 4.0,
+     "s": "frankenstein-2025"
+    },
+    {
+     "n": "Hellboy II: The Golden Army",
+     "y": "2008",
+     "r": 4.0,
+     "s": "hellboy-ii-the-golden-army"
+    },
+    {
+     "n": "Pacific Rim",
+     "y": "2013",
+     "r": 4.0,
+     "s": "pacific-rim"
+    },
+    {
+     "n": "The Shape of Water",
+     "y": "2017",
+     "r": 4.0,
+     "s": "the-shape-of-water"
+    },
+    {
+     "n": "Crimson Peak",
+     "y": "2015",
+     "r": 3.5,
+     "s": "crimson-peak"
+    },
+    {
+     "n": "Cronos",
+     "y": "1992",
+     "r": 3.5,
+     "s": "cronos"
+    },
+    {
+     "n": "Blade II",
+     "y": "2002",
+     "r": 3.0,
+     "s": "blade-ii"
+    },
+    {
+     "n": "Guillermo del Toro's Pinocchio",
+     "y": "2022",
+     "r": 3.0,
+     "s": "guillermo-del-toros-pinocchio"
+    },
+    {
+     "n": "Mimic",
+     "y": "1997",
+     "r": 2.5,
+     "s": "mimic"
+    },
+    {
+     "n": "Hellboy",
+     "y": "2004",
+     "r": 2.5,
+     "s": "hellboy"
+    }
+   ]
+  },
+  {
+   "d": "Alejandro González Iñárritu",
+   "url": "https://boxd.it/XFudy",
+   "films": [
+    {
+     "n": "Amores Perros",
+     "y": "2000",
+     "r": 4.5,
+     "s": "amores-perros"
+    },
+    {
+     "n": "Birdman or (The Unexpected Virtue of Ignorance)",
+     "y": "2014",
+     "r": 3.5,
+     "s": "birdman-or-the-unexpected-virtue-of-ignorance"
+    },
+    {
+     "n": "Digger",
+     "y": "2026",
+     "r": 3.0,
+     "s": "digger-2026"
+    }
+   ]
+  },
+  {
+   "d": "Alonso Ruizpalacios",
+   "url": "https://boxd.it/WZggE",
+   "films": [
+    {
+     "n": "Museo",
+     "y": "2018",
+     "r": 4.5,
+     "s": "museo"
+    },
+    {
+     "n": "Café Paraíso",
+     "y": "2008",
+     "r": 3.5,
+     "s": "cafe-paraiso"
+    },
+    {
+     "n": "Green",
+     "y": "2016",
+     "r": 3.5,
+     "s": "green-2016"
+    },
+    {
+     "n": "The Cu Bird's Last Song",
+     "y": "2010",
+     "r": 3.0,
+     "s": "the-cu-birds-last-song"
+    }
+   ]
+  },
+  {
+   "d": "Sam Raimi",
+   "url": "https://boxd.it/VOw2s",
+   "films": [
+    {
+     "n": "Evil Dead II",
+     "y": "1987",
+     "r": 5.0,
+     "s": "evil-dead-ii"
+    },
+    {
+     "n": "Spider-Man 2",
+     "y": "2004",
+     "r": 4.5,
+     "s": "spider-man-2"
+    },
+    {
+     "n": "Army of Darkness",
+     "y": "1992",
+     "r": 4.0,
+     "s": "army-of-darkness"
+    },
+    {
+     "n": "Spider-Man",
+     "y": "2002",
+     "r": 4.0,
+     "s": "spider-man"
+    },
+    {
+     "n": "Darkman",
+     "y": "1990",
+     "r": 4.0,
+     "s": "darkman"
+    },
+    {
+     "n": "Spider-Man 3",
+     "y": "2007",
+     "r": 3.5,
+     "s": "spider-man-3"
+    },
+    {
+     "n": "The Evil Dead",
+     "y": "1981",
+     "r": 2.5,
+     "s": "the-evil-dead"
+    },
+    {
+     "n": "Doctor Strange in the Multiverse of Madness",
+     "y": "2022",
+     "r": 2.5,
+     "s": "doctor-strange-in-the-multiverse-of-madness"
+    },
+    {
+     "n": "Oz the Great and Powerful",
+     "y": "2013",
+     "r": 2.0,
+     "s": "oz-the-great-and-powerful"
+    }
+   ]
+  },
+  {
+   "d": "Jean-Pierre Melville",
+   "url": "https://boxd.it/Pb7bi",
+   "films": [
+    {
+     "n": "L'Armée des ombres",
+     "y": "1969",
+     "r": 5.0,
+     "s": "army-of-shadows"
+    },
+    {
+     "n": "Le Samouraï",
+     "y": "1967",
+     "r": 5.0,
+     "s": "le-samourai"
+    },
+    {
+     "n": "Le Cercle Rouge",
+     "y": "1970",
+     "r": 4.5,
+     "s": "le-cercle-rouge"
+    },
+    {
+     "n": "Le Deuxième Souffle",
+     "y": "1966",
+     "r": 4.0,
+     "s": "le-deuxieme-souffle"
+    },
+    {
+     "n": "Bob le Flambeur",
+     "y": "1956",
+     "r": 3.5,
+     "s": "bob-le-flambeur"
+    },
+    {
+     "n": "A Cop",
+     "y": "1972",
+     "r": 3.5,
+     "s": "a-cop-1972"
+    },
+    {
+     "n": "Léon Morin, Priest",
+     "y": "1961",
+     "r": 3.0,
+     "s": "leon-morin-priest"
+    },
+    {
+     "n": "Magnet of Doom",
+     "y": "1963",
+     "r": 3.0,
+     "s": "magnet-of-doom"
+    },
+    {
+     "n": "Le Doulos",
+     "y": "1962",
+     "r": 3.0,
+     "s": "le-doulos"
+    },
+    {
+     "n": "Two Men in Manhattan",
+     "y": "1959",
+     "r": 2.5,
+     "s": "two-men-in-manhattan"
+    },
+    {
+     "n": "The Strange Ones",
+     "y": "1950",
+     "r": 2.0,
+     "s": "the-strange-ones-1950"
+    }
+   ]
+  },
+  {
+   "d": "Steven Spielberg",
+   "url": "https://boxd.it/WKAAa",
+   "films": [
+    {
+     "n": "Jurassic Park",
+     "y": "1993",
+     "r": 5.0,
+     "s": "jurassic-park"
+    },
+    {
+     "n": "Jaws",
+     "y": "1975",
+     "r": 4.5,
+     "s": "jaws"
+    },
+    {
+     "n": "A.I. Artificial Intelligence",
+     "y": "2001",
+     "r": 4.5,
+     "s": "ai-artificial-intelligence"
+    },
+    {
+     "n": "Indiana Jones and the Temple of Doom",
+     "y": "1984",
+     "r": 4.0,
+     "s": "indiana-jones-and-the-temple-of-doom"
+    },
+    {
+     "n": "War of the Worlds",
+     "y": "2005",
+     "r": 4.0,
+     "s": "war-of-the-worlds"
+    },
+    {
+     "n": "Minority Report",
+     "y": "2002",
+     "r": 4.0,
+     "s": "minority-report"
+    },
+    {
+     "n": "Duel",
+     "y": "1971",
+     "r": 4.0,
+     "s": "duel"
+    },
+    {
+     "n": "The Fabelmans",
+     "y": "2022",
+     "r": 4.0,
+     "s": "the-fabelmans"
+    },
+    {
+     "n": "Ready Player One",
+     "y": "2018",
+     "r": 4.0,
+     "s": "ready-player-one"
+    },
+    {
+     "n": "West Side Story",
+     "y": "2021",
+     "r": 4.0,
+     "s": "west-side-story-2021"
+    },
+    {
+     "n": "The Adventures of Tintin",
+     "y": "2011",
+     "r": 4.0,
+     "s": "the-adventures-of-tintin"
+    },
+    {
+     "n": "Raiders of the Lost Ark",
+     "y": "1981",
+     "r": 3.5,
+     "s": "raiders-of-the-lost-ark"
+    },
+    {
+     "n": "E.T. the Extra-Terrestrial",
+     "y": "1982",
+     "r": 3.5,
+     "s": "et-the-extra-terrestrial"
+    },
+    {
+     "n": "Close Encounters of the Third Kind",
+     "y": "1977",
+     "r": 3.5,
+     "s": "close-encounters-of-the-third-kind"
+    },
+    {
+     "n": "The Lost World: Jurassic Park",
+     "y": "1997",
+     "r": 3.0,
+     "s": "the-lost-world-jurassic-park"
+    },
+    {
+     "n": "Always",
+     "y": "1989",
+     "r": 3.0,
+     "s": "always"
+    },
+    {
+     "n": "Catch Me If You Can",
+     "y": "2002",
+     "r": 3.0,
+     "s": "catch-me-if-you-can-2002"
+    },
+    {
+     "n": "Hook",
+     "y": "1991",
+     "r": 3.0,
+     "s": "hook"
+    },
+    {
+     "n": "Disclosure Day",
+     "y": "2026",
+     "r": 2.5,
+     "s": "disclosure-day"
+    },
+    {
+     "n": "The Terminal",
+     "y": "2004",
+     "r": 2.5,
+     "s": "the-terminal"
+    },
+    {
+     "n": "Indiana Jones and the Last Crusade",
+     "y": "1989",
+     "r": 2.5,
+     "s": "indiana-jones-and-the-last-crusade"
+    },
+    {
+     "n": "Indiana Jones and the Kingdom of the Crystal Skull",
+     "y": "2008",
+     "r": 2.5,
+     "s": "indiana-jones-and-the-kingdom-of-the-crystal-skull"
+    },
+    {
+     "n": "The BFG",
+     "y": "2016",
+     "r": 2.0,
+     "s": "the-bfg-2016"
+    }
+   ]
+  },
+  {
+   "d": "Jacques Tati",
+   "url": "https://boxd.it/MYCh8",
+   "films": [
+    {
+     "n": "Mon Oncle",
+     "y": "1958",
+     "r": 5.0,
+     "s": "mon-oncle"
+    },
+    {
+     "n": "PlayTime",
+     "y": "1967",
+     "r": 5.0,
+     "s": "playtime"
+    },
+    {
+     "n": "Trafic",
+     "y": "1971",
+     "r": 4.0,
+     "s": "trafic"
+    },
+    {
+     "n": "Monsieur Hulot's Holiday",
+     "y": "1953",
+     "r": 3.5,
+     "s": "monsieur-hulots-holiday"
+    },
+    {
+     "n": "Jour de Fête",
+     "y": "1949",
+     "r": 3.0,
+     "s": "jour-de-fete"
+    },
+    {
+     "n": "Parade",
+     "y": "1974",
+     "r": 2.5,
+     "s": "parade"
+    },
+    {
+     "n": "School for Postmen",
+     "y": "1946",
+     "r": 2.5,
+     "s": "school-for-postmen"
+    },
+    {
+     "n": "Forza Bastia",
+     "y": "2000",
+     "r": 2.5,
+     "s": "forza-bastia"
+    }
+   ]
+  },
+  {
+   "d": "Blake Edwards",
+   "url": "https://boxd.it/MZPDI",
+   "films": [
+    {
+     "n": "The Party",
+     "y": "1968",
+     "r": 5.0,
+     "s": "the-party"
+    },
+    {
+     "n": "The Pink Panther",
+     "y": "1963",
+     "r": 4.0,
+     "s": "the-pink-panther-1963"
+    },
+    {
+     "n": "A Shot in the Dark",
+     "y": "1964",
+     "r": 4.0,
+     "s": "a-shot-in-the-dark"
+    },
+    {
+     "n": "The Pink Panther Strikes Again",
+     "y": "1976",
+     "r": 3.5,
+     "s": "the-pink-panther-strikes-again"
+    },
+    {
+     "n": "Revenge of the Pink Panther",
+     "y": "1978",
+     "r": 3.0,
+     "s": "revenge-of-the-pink-panther"
+    },
+    {
+     "n": "Trail of the Pink Panther",
+     "y": "1982",
+     "r": 2.5,
+     "s": "trail-of-the-pink-panther"
+    },
+    {
+     "n": "The Return of the Pink Panther",
+     "y": "1975",
+     "r": 2.5,
+     "s": "the-return-of-the-pink-panther"
+    }
+   ]
+  },
+  {
+   "d": "John Woo",
+   "url": "https://boxd.it/ZlfDY",
+   "films": [
+    {
+     "n": "Hard Boiled",
+     "y": "1992",
+     "r": 5.0,
+     "s": "hard-boiled"
+    },
+    {
+     "n": "The Killer",
+     "y": "1989",
+     "r": 5.0,
+     "s": "the-killer"
+    },
+    {
+     "n": "A Better Tomorrow II",
+     "y": "1987",
+     "r": 4.5,
+     "s": "a-better-tomorrow-ii"
+    },
+    {
+     "n": "A Better Tomorrow",
+     "y": "1986",
+     "r": 4.0,
+     "s": "a-better-tomorrow"
+    },
+    {
+     "n": "Face/Off",
+     "y": "1997",
+     "r": 3.5,
+     "s": "face-off"
+    }
+   ]
+  }
+ ],
+ "cinq": [
+  {
+   "n": "Le Roman d'un tricheur",
+   "y": "1936",
+   "u": "https://boxd.it/374",
+   "s": "the-story-of-a-cheat"
+  },
+  {
+   "n": "Seven Samurai",
+   "y": "1954",
+   "u": "https://boxd.it/2axi",
+   "s": "seven-samurai"
+  },
+  {
+   "n": "Mon Oncle",
+   "y": "1958",
+   "u": "https://boxd.it/2apy",
+   "s": "mon-oncle"
+  },
+  {
+   "n": "Touch of Evil",
+   "y": "1958",
+   "u": "https://boxd.it/28II",
+   "s": "touch-of-evil"
+  },
+  {
+   "n": "Hiroshima Mon Amour",
+   "y": "1959",
+   "u": "https://boxd.it/22WY",
+   "s": "hiroshima-mon-amour"
+  },
+  {
+   "n": "Some Like It Hot",
+   "y": "1959",
+   "u": "https://boxd.it/2aNA",
+   "s": "some-like-it-hot"
+  },
+  {
+   "n": "La Dolce Vita",
+   "y": "1960",
+   "u": "https://boxd.it/2anC",
+   "s": "la-dolce-vita"
+  },
+  {
+   "n": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+   "y": "1964",
+   "u": "https://boxd.it/29eY",
+   "s": "dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb"
+  },
+  {
+   "n": "Le Bonheur",
+   "y": "1965",
+   "u": "https://boxd.it/xyk",
+   "s": "happiness-1965"
+  },
+  {
+   "n": "Il buono, il brutto, il cattivo",
+   "y": "1966",
+   "u": "https://boxd.it/2ape",
+   "s": "the-good-the-bad-and-the-ugly"
+  },
+  {
+   "n": "Blow-Up",
+   "y": "1966",
+   "u": "https://boxd.it/2966",
+   "s": "blow-up"
+  },
+  {
+   "n": "PlayTime",
+   "y": "1967",
+   "u": "https://boxd.it/1WLK",
+   "s": "playtime"
+  },
+  {
+   "n": "Le Samouraï",
+   "y": "1967",
+   "u": "https://boxd.it/22ZI",
+   "s": "le-samourai"
+  },
+  {
+   "n": "The Graduate",
+   "y": "1967",
+   "u": "https://boxd.it/18Im",
+   "s": "the-graduate"
+  },
+  {
+   "n": "2001: A Space Odyssey",
+   "y": "1968",
+   "u": "https://boxd.it/2bf0",
+   "s": "2001-a-space-odyssey"
+  },
+  {
+   "n": "The Party",
+   "y": "1968",
+   "u": "https://boxd.it/1VnC",
+   "s": "the-party"
+  },
+  {
+   "n": "L'Armée des ombres",
+   "y": "1969",
+   "u": "https://boxd.it/1Mli",
+   "s": "army-of-shadows"
+  },
+  {
+   "n": "Z",
+   "y": "1969",
+   "u": "https://boxd.it/26pY",
+   "s": "z"
+  },
+  {
+   "n": "La Planète sauvage",
+   "y": "1973",
+   "u": "https://boxd.it/1KnQ",
+   "s": "fantastic-planet"
+  },
+  {
+   "n": "The Long Goodbye",
+   "y": "1973",
+   "u": "https://boxd.it/281O",
+   "s": "the-long-goodbye"
+  },
+  {
+   "n": "The Texas Chain Saw Massacre",
+   "y": "1974",
+   "u": "https://boxd.it/1lcS",
+   "s": "the-texas-chain-saw-massacre"
+  },
+  {
+   "n": "The Godfather Part II",
+   "y": "1974",
+   "u": "https://boxd.it/2aNq",
+   "s": "the-godfather-part-ii"
+  },
+  {
+   "n": "Phantom of the Paradise",
+   "y": "1974",
+   "u": "https://boxd.it/1s34",
+   "s": "phantom-of-the-paradise"
+  },
+  {
+   "n": "Le Vieux Fusil",
+   "y": "1975",
+   "u": "https://boxd.it/25lG",
+   "s": "the-old-gun"
+  },
+  {
+   "n": "Profondo rosso",
+   "y": "1975",
+   "u": "https://boxd.it/1E1E",
+   "s": "deep-red"
+  },
+  {
+   "n": "Suspiria",
+   "y": "1977",
+   "u": "https://boxd.it/1SNW",
+   "s": "suspiria"
+  },
+  {
+   "n": "Sorcerer",
+   "y": "1977",
+   "u": "https://boxd.it/14J6",
+   "s": "sorcerer"
+  },
+  {
+   "n": "The Deer Hunter",
+   "y": "1978",
+   "u": "https://boxd.it/1T6O",
+   "s": "the-deer-hunter"
+  },
+  {
+   "n": "Buffet Froid",
+   "y": "1979",
+   "u": "https://boxd.it/15YG",
+   "s": "buffet-froid"
+  },
+  {
+   "n": "Alien",
+   "y": "1979",
+   "u": "https://boxd.it/2awY",
+   "s": "alien"
+  },
+  {
+   "n": "Raging Bull",
+   "y": "1980",
+   "u": "https://boxd.it/28yI",
+   "s": "raging-bull"
+  },
+  {
+   "n": "The Thing",
+   "y": "1982",
+   "u": "https://boxd.it/294O",
+   "s": "the-thing"
+  },
+  {
+   "n": "Blade Runner",
+   "y": "1982",
+   "u": "https://boxd.it/2bcA",
+   "s": "blade-runner"
+  },
+  {
+   "n": "Paris, Texas",
+   "y": "1984",
+   "u": "https://boxd.it/29Ts",
+   "s": "paris-texas"
+  },
+  {
+   "n": "Police Story",
+   "y": "1985",
+   "u": "https://boxd.it/1Zhe",
+   "s": "police-story"
+  },
+  {
+   "n": "Blue Velvet",
+   "y": "1986",
+   "u": "https://boxd.it/29BI",
+   "s": "blue-velvet"
+  },
+  {
+   "n": "Stand by Me",
+   "y": "1986",
+   "u": "https://boxd.it/2aOe",
+   "s": "stand-by-me"
+  },
+  {
+   "n": "Evil Dead II",
+   "y": "1987",
+   "u": "https://boxd.it/29Ge",
+   "s": "evil-dead-ii"
+  },
+  {
+   "n": "Akira",
+   "y": "1988",
+   "u": "https://boxd.it/2b1i",
+   "s": "akira"
+  },
+  {
+   "n": "Le Tombeau des lucioles",
+   "y": "1988",
+   "u": "https://boxd.it/1RUM",
+   "s": "grave-of-the-fireflies"
+  },
+  {
+   "n": "Nuovo Cinema Paradiso",
+   "y": "1988",
+   "u": "https://boxd.it/1UlA",
+   "s": "cinema-paradiso"
+  },
+  {
+   "n": "The Killer",
+   "y": "1989",
+   "u": "https://boxd.it/1Vha",
+   "s": "the-killer"
+  },
+  {
+   "n": "Jurassic Park",
+   "y": "1993",
+   "u": "https://boxd.it/2aA2",
+   "s": "jurassic-park"
+  },
+  {
+   "n": "Chungking Express",
+   "y": "1994",
+   "u": "https://boxd.it/1UDa",
+   "s": "chungking-express"
+  },
+  {
+   "n": "La Reine Margot",
+   "y": "1994",
+   "u": "https://boxd.it/1Wec",
+   "s": "queen-margot-1994"
+  },
+  {
+   "n": "La Haine",
+   "y": "1995",
+   "u": "https://boxd.it/2as8",
+   "s": "la-haine"
+  },
+  {
+   "n": "The Matrix",
+   "y": "1999",
+   "u": "https://boxd.it/2a1m",
+   "s": "the-matrix"
+  },
+  {
+   "n": "Magnolia",
+   "y": "1999",
+   "u": "https://boxd.it/2aze",
+   "s": "magnolia"
+  },
+  {
+   "n": "Le Goût des autres",
+   "y": "2000",
+   "u": "https://boxd.it/1VBY",
+   "s": "the-taste-of-others"
+  },
+  {
+   "n": "Yi Yi",
+   "y": "2000",
+   "u": "https://boxd.it/1vCw",
+   "s": "yi-yi"
+  },
+  {
+   "n": "Mulholland Drive",
+   "y": "2001",
+   "u": "https://boxd.it/297o",
+   "s": "mulholland-drive"
+  },
+  {
+   "n": "Y Tu Mamá También",
+   "y": "2001",
+   "u": "https://boxd.it/28QM",
+   "s": "y-tu-mama-tambien"
+  },
+  {
+   "n": "Punch-Drunk Love",
+   "y": "2002",
+   "u": "https://boxd.it/20E4",
+   "s": "punch-drunk-love"
+  },
+  {
+   "n": "Memories of Murder",
+   "y": "2003",
+   "u": "https://boxd.it/1TSo",
+   "s": "memories-of-murder"
+  },
+  {
+   "n": "The Lord of the Rings: The Return of the King",
+   "y": "2003",
+   "u": "https://boxd.it/2b5u",
+   "s": "the-lord-of-the-rings-the-return-of-the-king"
+  },
+  {
+   "n": "Eternal Sunshine of the Spotless Mind",
+   "y": "2004",
+   "u": "https://boxd.it/6YK",
+   "s": "eternal-sunshine-of-the-spotless-mind"
+  },
+  {
+   "n": "King Kong",
+   "y": "2005",
+   "u": "https://boxd.it/2aLa",
+   "s": "king-kong-2005"
+  },
+  {
+   "n": "El laberinto del fauno",
+   "y": "2006",
+   "u": "https://boxd.it/28No",
+   "s": "pans-labyrinth"
+  },
+  {
+   "n": "Children of Men",
+   "y": "2006",
+   "u": "https://boxd.it/1Y2i",
+   "s": "children-of-men"
+  },
+  {
+   "n": "Little Miss Sunshine",
+   "y": "2006",
+   "u": "https://boxd.it/29EW",
+   "s": "little-miss-sunshine"
+  },
+  {
+   "n": "Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan",
+   "y": "2006",
+   "u": "https://boxd.it/2agQ",
+   "s": "borat-cultural-learnings-of-america-for-make-benefit-glorious-nation-of-kazakhstan"
+  },
+  {
+   "n": "Un prophète",
+   "y": "2009",
+   "u": "https://boxd.it/1BGE",
+   "s": "a-prophet"
+  },
+  {
+   "n": "Tabu",
+   "y": "2012",
+   "u": "https://boxd.it/3h40",
+   "s": "tabu"
+  },
+  {
+   "n": "Whiplash",
+   "y": "2014",
+   "u": "https://boxd.it/7bQA",
+   "s": "whiplash-2014"
+  },
+  {
+   "n": "Mad Max: Fury Road",
+   "y": "2015",
+   "u": "https://boxd.it/2DjO",
+   "s": "mad-max-fury-road"
+  },
+  {
+   "n": "Parasite",
+   "y": "2019",
+   "u": "https://boxd.it/hTha",
+   "s": "parasite-2019"
+  },
+  {
+   "n": "Uncut Gems",
+   "y": "2019",
+   "u": "https://boxd.it/gXGc",
+   "s": "uncut-gems"
+  },
+  {
+   "n": "Druk",
+   "y": "2020",
+   "u": "https://boxd.it/lkba",
+   "s": "another-round"
+  },
+  {
+   "n": "Annette",
+   "y": "2021",
+   "u": "https://boxd.it/f0RS",
+   "s": "annette"
+  },
+  {
+   "n": "As bestas",
+   "y": "2022",
+   "u": "https://boxd.it/w1L6",
+   "s": "the-beasts-2022"
+  },
+  {
+   "n": "Decision to Leave",
+   "y": "2022",
+   "u": "https://boxd.it/qp9e",
+   "s": "decision-to-leave"
+  },
+  {
+   "n": "Fire of Love",
+   "y": "2022",
+   "u": "https://boxd.it/yoPY",
+   "s": "fire-of-love-2022"
+  },
+  {
+   "n": "Godzilla Minus One",
+   "y": "2023",
+   "u": "https://boxd.it/zu4c",
+   "s": "godzilla-minus-one"
+  },
+  {
+   "n": "Straume",
+   "y": "2024",
+   "u": "https://boxd.it/v1Ei",
+   "s": "flow-2024"
+  },
+  {
+   "n": "Le Royaume",
+   "y": "2024",
+   "u": "https://boxd.it/EPbS",
+   "s": "the-kingdom-2024"
+  },
+  {
+   "n": "The Secret Agent",
+   "y": "2025",
+   "u": "https://boxd.it/KkUE",
+   "s": "the-secret-agent-2025"
+  },
+  {
+   "n": "La Gradiva",
+   "y": "2026",
+   "u": "https://boxd.it/HGtE",
+   "s": "la-gradiva"
+  },
+  {
+   "n": "You Can See Everything",
+   "y": "2026",
+   "u": "https://boxd.it/16mVo",
+   "s": "you-can-see-everything"
+  },
+  {
+   "n": "Hard Boiled",
+   "y": "1992",
+   "u": "https://boxd.it/1T6a",
+   "s": "hard-boiled"
+  },
+  {
+   "n": "Vertigo",
+   "y": "1958",
+   "u": "https://boxd.it/2apI",
+   "s": "vertigo"
+  }
+ ],
+ "critiques": [
+  {
+   "slug": "fantastic-planet",
+   "film": "La Planète sauvage",
+   "annee": "1973",
+   "note": 5.0,
+   "vu": "2024-05-19",
+   "paras": [
+    "<b>L'Odysée de La Planète Sauvage</b>",
+    "800 000 entrées en France, résonance internationale, prix spécial du jury à Cannes… La Planète Sauvage passionne avec ses thèmes multiples et son surréalisme, accompagné d’une BO folle. Folle toute comme sa production compliquée dans le contexte du Printemps de Prague."
+   ]
+  },
+  {
+   "slug": "hellboy-ii-the-golden-army",
+   "film": "Hellboy II: The Golden Army",
+   "annee": "2008",
+   "note": 4.0,
+   "vu": "2026-08-28",
+   "paras": [
+    "Premier film où del Toro bénéficie d’une véritable liberté artistique (et ça se sent) à Hollywood, après Le Labyrinthe de Pan, certes un chef-d’œuvre, mais dont la production s’est très mal passée, et un premier Hellboy raté à mon sens. Il en résulte un film beaucoup plus beau, personnel et intime avec un budget plus confortable."
+   ]
+  },
+  {
+   "slug": "untamable",
+   "film": "Indomptables",
+   "annee": "2025",
+   "note": 4.0,
+   "vu": "2025-06-20",
+   "paras": [
+    "Film très surprenant mélangeant le drame familial et le polar « politique » dans un pays plongé dans la violence, laissant entrevoir, de manière surprenante, une belle perspective de réalisation à Ngijol qui a su adapter les codes du film noir sans tomber dans une forme d’egotrip."
+   ]
+  },
+  {
+   "slug": "the-life-of-chuck",
+   "film": "The Life of Chuck",
+   "annee": "2024",
+   "note": 2.0,
+   "vu": "2025-06-22",
+   "paras": [
+    "Flanagan est malheureusement bien loin de la maestria de The Haunting of Hill House (à l’exception de la scène dans le grenier), et sombre dans une narration barbante, divisée en trois parties assez inégales. Il semble également vouloir trop respecter le texte de King, notamment à travers la voix off et l’antéchronologie, qui, à mon sens, ne fonctionnent pas dans le film."
+   ]
+  },
+  {
+   "slug": "la-grazia",
+   "film": "La Grazia",
+   "annee": "2025",
+   "note": 4.5,
+   "vu": "2026-01-29",
+   "paras": [
+    "Sorrentino est donc bel est bien l’un des rares (le seul?) à avoir digéré Kundera."
+   ]
+  },
+  {
+   "slug": "pacific-rim",
+   "film": "Pacific Rim",
+   "annee": "2013",
+   "note": 4.0,
+   "vu": "2026-08-27",
+   "paras": [
+    "Quelques scènes assez grossières, sûrement dues au mauvais scénariste Travis Beacham, mais le blockbuster de del Toro est globalement très divertissant."
+   ]
+  }
+ ],
+ "analyses": {
+  "you-can-see-everything": {
+   "slug": "you-can-see-everything",
+   "film": "You Can See Everything",
+   "annee": "2026",
+   "note": 5.0,
+   "vu": "2026-12-01",
+   "titre": "You Can See Everything : l’amour contre l’absurde",
+   "paras": [
+    "« Ce que nous croyons être Dieu est en fait l’amour ». La phrase arrive à la toute fin de <i>You Can See Everything</i>, et elle éclaire tout ce qui précède. Elizabeth Holmes l’aurait dite au parloir, sans caméra. Elle nous parvient par un script tiré des souvenirs de Nathan Fielder, qu’il relit avec l’actrice Amanda Seyfried. Rien ne prouve qu’elle soit <b>vraie</b>.",
+    "Le titre, lui, <b>ment</b>. <i>You Can See Everything</i> apparaît à l’horizon, à moitié caché par une mer qui s’étend à perte de vue. On nous promet de tout voir, mais on ne peut même pas lire la promesse en entier. Pendant trois heures, le spectateur croit pouvoir repêcher la vérité, comme Scottie pensait sauver Madeleine de la noyade dans <i>Vertigo</i>. Mais la vérité se fait engloutir par les mensonges des personnages. Le titre vient d’ailleurs de Holmes elle-même, dans un message envoyé à Fielder depuis la plage. Le film porte donc la parole d’une fraudeuse. Difficile de dire qu’on n’était pas prévenus.",
+    "Mais alors, que sommes-nous en train de regarder ? Un documentaire ? Une fiction ? Les deux, certes. Mais en réalité, <i>You Can See Everything</i> a surtout les caractéristiques d’un film-essai : une forme libre, à la croisée du documentaire et de l’expérimentation, où les images ne servent pas à illustrer une idée mais à la chercher. Un autre film-essai avait ouvert cette voie. Au début de <i>F for Fake</i>, Orson Welles annonce que raconter, c’est presque à coup sûr mentir. Il y filme Elmyr de Hory, faussaire de génie qui a fait de sa vie une fiction. Un demi-siècle plus tard, Holmes et son compagnon Billy Evans semblent chercher la même chose en ouvrant leur porte à Nathan Fielder et Lance Oppenheim. Quand Billy réclame un pourcentage des recettes, on peut y voir le désir de rester propriétaire de son image. Nous ne saurons jamais si sa compagne était au courant.",
+    "Elmyr trompait les experts, Holmes et Billy s’en passent. Ils n’en ont plus besoin dans les États-Unis de Trump, où une histoire bien racontée pèse plus lourd qu’un fait. C’est ce pays que filment Fielder et Oppenheim, l’affaire Theranos n’étant qu’un prétexte, et ils lui donnent la forme qui lui ressemble : une fiction à son image, dans un monde où la satire est dépassée par le réel. Il ne reste plus qu’à le filmer pour qu’il ait l’air inventé.",
+    "Que devient la ruée vers l’Ouest, une fois arrivée à la mer ? Et que deviennent Elizabeth et Billy, quand l’horizon de la tech se referme sur eux ? Ils s’enferment. Là où le western ouvrait l’image aux grands espaces, David Bolen la resserre dans un 4:3 étouffant, où Holmes semble déjà en cellule au milieu de son propre salon. Puis la caméra s’approche, jusqu’à ne garder que les yeux. On croit la vérité à portée de regard, mais plus on est près, moins on voit. Les fondus dissolvent les scènes comme dans un mauvais rêve de Lynch, la musique magnifique d’Ari Balouzian épouse celle de <i>Vertigo</i> de Hitchcock, et le documentaire vire au thriller, puis à l’horreur. Si l’on ne peut plus filmer le réel, qui sont ces gens ? Des personnages. Peut-être des monstres.",
+    "Le couple a tout pour tenir ce rôle. Holmes semble déconnectée de notre monde, comme lorsque Fielder lui montre le célèbre sketch d’Abbott et Costello « Who’s on First? ». Plus tard, devant <i>The Dropout</i>, elle se regarde sous les traits d’Amanda Seyfried. Plus tard, dans la même pièce, cette fois c’est l’actrice qui regarde Elizabeth la regarder. Holmes devient alors un personnage insaisissable, qu’Elizabeth et Amanda interprètent à tour de rôle. Le piège est installé.",
+    "Billy, lui, regarde des vidéos de science en accéléré et contrôle l’avatar IA de sa compagne. Pendant qu’elle est en prison, il écrit aussi sur son compte X, et des horreurs partent sous le nom d’une femme qui ne peut pas les poster elle-même. Au dîner, quand Seyfried demande si Holmes est fan de Charlie Kirk, il répond que lui, oui. Elle insulte Kirk, il s’emporte, et deux Amériques se coupent la parole. Cette Amérique, Fielder l’avait déjà croisée. Dans le dernier épisode de <i>Nathan for You</i>, Bill Heath misait sur Trump devant un débat de 2016 tout en cherchant son amour de jeunesse. De Bill à Billy, le pays a sombré dans la post-vérité, mais la question reste la même : que reste-t-il chez un homme quand on ne peut rien lui pardonner moralement ?",
+    "Encore faudrait-il pouvoir répondre avec certitude. Comme Winston dans <i>1984</i>, le spectateur cherche la vérité dans des archives réécrites, à ceci près que chacun, désormais, fabrique son propre mensonge, ou sa meilleure vérité. Fielder et Seyfried n’échappent pas à la règle. Personne ne peut plus prétendre documenter le réel, alors le documentaire se noie dans la fiction, et inversement. Fielder continue pourtant de demander pourquoi. Camus appelait absurde ce face-à-face entre un homme qui réclame du sens et un monde qui se tait. La question monte, retombe, il la reprend. Sisyphe est devenu documentariste, ce qui est d’autant plus drôle que le comédien était, pour Camus, une autre figure de l’homme absurde. Fielder est les deux à la fois, lui qui joue depuis toujours le même personnage comique. À force de paraître, on finit par être. À force de répéter ses mensonges, le couple finit par y croire. Reste à savoir qui, de l’homme ou du rôle, pose les questions, et qui y répond.",
+    "Quand les réponses manquent, Nathan reconstitue, et son film devient le miroir de <i>Close-Up</i>. Kiarostami y racontait l’histoire de Hossain Sabzian, un homme pauvre et cinéphile qui s’était fait passer pour le cinéaste Mohsen Makhmalbaf auprès d’une famille de Téhéran. La fraude y est rejouée par ceux qui l’ont vécue, l’arrestation montrée deux fois, du dehors puis du dedans, et le procès filmé dans la salle d’audience. <i>You Can See Everything</i> commence là où <i>Close-Up</i> finit. La fraude est connue, le jugement rendu, il reste trente-quatre jours avant la prison, puis tout ce qui vient après l’ellipse. Kiarostami reconstituait l’imposture pour comprendre l’homme. Fielder reconstitue l’absence : une négociation dont il ne reste pas d’images, une visite sans micro ni caméra. Et là où Sabzian jouait son propre rôle, Holmes est jouée par une autre, comme Madeleine l’était par Judy : tout est faux-semblant.",
+    "Tandis que Fielder écrit les mots de Holmes et les relit ouvertement avec Seyfried, devant nous, Kiarostami se montrait plus discret, soufflant à Sabzian une partie de ses répliques pour les séquences du procès. Le soupçon est cependant identique. Dans <i>Close-Up</i>, l’un des fils de la famille ne se laisse pas attendrir. Ce dernier accuse Sabzian de jouer désormais une personne sentimentale, de la même manière que le spectateur accuse Holmes de mentir et de se faire passer pour une victime.",
+    "Mais le doute change de camp. Pendant la première heure, Fielder met Billy en garde contre les mensonges de sa compagne. Puis tout s’inverse : c’est elle qui semblerait être sous l’emprise de Billy. Arrivé en la détestant, le spectateur repart sans y parvenir tout à fait. Est-elle vraiment devenue une victime, ou est-ce son nouveau rôle ? Ou celui que Fielder lui a écrit ? La vérité se noie dans ses contraires. Elle laisse chacun seul avec son émotion, mais une émotion guidée par le regard d’un réalisateur, ses réécritures et ses reconstitutions. Tout semble vrai, rien ne semble faux : le piège du cinéma s’est refermé sur nous, et nous n’avons rien vu venir.",
+    "Une chose échappe pourtant au piège : on peut tout jouer, sauf le besoin qui pousse à jouer. Sabzian volait un nom pour qu’on écoute enfin sa souffrance. À la fin de <i>F for Fake</i>, dans une scène inventée de toutes pièces, Welles fait dire à un vieux faussaire mourant qu’il doit croire que l’art est réel. Fielder, lui, emprunte les mots d’une fraudeuse pour dire qu’il croit à l’amour. Alors, quand Seyfried soupçonne l’emprise, il maintient que cet amour existe. Il n’excuse ni la fraude ni les mensonges. Il constate qu’au milieu de tout ce faux, deux personnes qu’on a détestées s’aiment. C’est l’idée la plus dérangeante du film, et la plus belle : il y a de l’amour même chez les pires d’entre nous. On peut les juger, mais on ne peut plus en faire des monstres.",
+    "Nathan prétendait avoir choisi le sien, avant que le dernier plan ne le trahisse. Il disait avoir refusé de se baigner avec Holmes, et on les découvre, complices, dans cette mer qui recouvrait le titre. Il cherchait chez elle le mensonge et nous cachait son attachement. Doublure, faussaire, imposteur, escroc ; Hitchcock, Welles, Kiarostami, Fielder et Oppenheim : tout le monde se retrouve dans l’histoire du cinéma, avec la même question, qui nous renvoie à <i>La Chute</i> de Camus : agit-on par conviction, ou pour être reconnu, donc pour être aimé ? Fielder a cherché cet amour toute sa carrière. Dans <i>You Can See Everything</i>, il l’a filmé. Il faut imaginer Nathan heureux."
+   ],
+   "spoil": true,
+   "publie": "2026-12-27"
+  }
+ },
+ "journal": {
+  "1666615851": {
+   "r": 5.0
+  },
+  "1649527778": {
+   "r": 5.0
+  },
+  "1647083346": {
+   "r": 4.5
+  },
+  "1646666146": {
+   "r": 3.0
+  },
+  "1646113876": {
+   "r": 4.0
+  },
+  "1644204907": {
+   "r": 4.0
+  },
+  "1641417492": {
+   "r": 3.0
+  },
+  "1640532508": {
+   "r": 2.0
+  },
+  "1637265243": {
+   "r": 4.5
+  },
+  "1635631455": {
+   "r": 5.0
+  }
+ },
+ "connues": {
+  "hard-boiled": 5.0,
+  "vertigo": 5.0,
+  "close-up": 4.5,
+  "f-for-fake": 3.0,
+  "dune-part-two": 4.0,
+  "dune-2021": 4.0,
+  "vivarium": 3.0,
+  "the-invite-2026": 2.0,
+  "the-king-of-comedy": 4.5,
+  "the-killer": 5.0
+ },
+ "lues": {}
+}
