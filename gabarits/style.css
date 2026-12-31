@@ -126,3 +126,4 @@ html{scroll-behavior:smooth}
 /* titre bleu nuit, à plat : le plus foncé qui reste lisible sur la photo */
 .porte h1{color:#2C4BD2}
 .corps p:not(.signe):not(.credit),.une.premiere p:not(.d){text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:7 3 3}
+.une h3 span,.art h1 span{color:#2C4BD2}
