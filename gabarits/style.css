@@ -127,3 +127,4 @@ html{scroll-behavior:smooth}
 .porte h1{color:#2C4BD2}
 .corps p:not(.signe):not(.credit),.une.premiere p:not(.d){text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:7 3 3}
 .une h3 span,.art h1 span{color:#2C4BD2}
+:root{--accent:#2C4BD2}.badge,.cta a:first-child{color:#fff}.une .lire{align-self:flex-start;background:#2C4BD2;color:#fff;padding:10px 18px;border-radius:999px}footer a,.corps p a{color:var(--ink);text-decoration-color:#2C4BD2}
